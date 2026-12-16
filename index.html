@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit Ledger – iPhone app for accessibility audits of iOS apps</title>
+  <meta name="description" content="Log your iOS accessibility audit on the iPhone you're testing. WCAG 2.2 AA and EN 301 549: issues per screen, verdicts from your issues, retest rounds, PDF report and CSV issue list. In English, German and French. $49.99 once.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap">
+      <p class="brand">Audit Ledger</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap">
+        <h1 id="headline">Log your iOS accessibility audit on the iPhone you're testing.</h1>
+        <p class="lead">For auditors who test native iOS apps against WCAG&nbsp;2.2 AA and EN&nbsp;301&nbsp;549. Issues go against their screen and the verdicts follow from them. The client gets a PDF report and a CSV issue list, and the retest picks up where you left off.</p>
+        <p><a class="buy" href="https://apps.apple.com/app/id0000000000">Buy on the App Store – $49.99</a></p>
+        <p class="small">One price, paid once. iPhone, iOS&nbsp;17 or later. In English, German and French. No account, no tracking.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="why">
+      <div class="wrap">
+        <h2 id="why">Three reasons to choose it</h2>
+        <ul class="cards">
+          <li>
+            <h3>Log each issue on the screen you're testing</h3>
+            <p>It records what happened, the steps to reproduce, the assistive setting (VoiceOver, Dynamic Type, Bold Text, Reduce Motion, orientation or keyboard), the severity, the recommended fix and screenshots. You copy nothing over later.</p>
+          </li>
+          <li>
+            <h3>Verdicts and retests keep up with you</h3>
+            <p>An open issue makes its criterion <strong>Fail</strong>. Mark the rest <em>Checked, nothing found</em> or <em>Not applicable</em>, and the audit shows how many are <em>not checked yet</em>. A retest round carries every open issue to the new build, where you set each one Fixed or Still failing. One line sums up each round: "1 new · 1 fixed · 2 still failing".</p>
+          </li>
+          <li>
+            <h3>A checklist written for iOS</h3>
+            <p>All 55 WCAG&nbsp;2.2 A and AA criteria, each with our own iOS test steps in English, German or French and its EN&nbsp;301&nbsp;549 clause&nbsp;11 number. The six criteria with no EN clause and the four whose clause is void for software are marked.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="how">
+      <div class="wrap">
+        <h2 id="how">How an audit works</h2>
+        <p>The app shows these four steps on its first screen. One tap on <em>Open the example audit</em> loads a finished two-round audit, marked <em>Example</em>, so you can look around before you type anything. Swipe left to delete it.</p>
+        <ol class="steps">
+          <li>
+            <h3>Set up the audit</h3>
+            <p>Enter the client, app, build, device and iOS version. Then add the screens and journeys you agreed with the client.</p>
+          </li>
+          <li>
+            <h3>Test each screen and log every issue</h3>
+            <p>Work through each screen with VoiceOver and the other settings. Every issue you log goes against that screen.</p>
+          </li>
+          <li>
+            <h3>Mark the rest of the checklist</h3>
+            <p>Mark each remaining criterion <em>Checked, nothing found</em> or <em>Not applicable</em>. Once every criterion has a verdict, the audit tells you to share the report.</p>
+          </li>
+          <li>
+            <h3>Share the report, then retest</h3>
+            <p>Send the PDF report and the CSV issue list through the share sheet. When the client's fixed build arrives, start a retest round and give each issue its result.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section aria-labelledby="example">
+      <div class="wrap">
+        <h2 id="example">An issue, as the report shows it</h2>
+        <p>This issue comes from the example audit in the app: a made-up banking app, in its second round.</p>
+        <figure class="issue">
+          <figcaption><span class="id">I-002</span> <span class="sev">High</span> <span class="status fail"><span aria-hidden="true">✕</span> Still failing</span></figcaption>
+          <dl>
+            <dt>Screen</dt><dd>Account overview</dd>
+            <dt>Criteria</dt><dd>1.4.4 Resize text (Level AA, EN 301 549 11.1.4.4)</dd>
+            <dt>Setting</dt><dd>Dynamic Type</dd>
+            <dt>What happened</dt><dd>Account balance is cut off at the largest text size</dd>
+            <dt>Steps to reproduce</dt><dd>1. Set Dynamic Type to the largest accessibility size<br>2. Open Account overview</dd>
+            <dt>Recommended fix</dt><dd>Let the balance label wrap onto more lines instead of truncating</dd>
+          </dl>
+        </figure>
+        <p><a href="sample-report.pdf">See the whole sample report (PDF)</a></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="also">
+      <div class="wrap">
+        <h2 id="also">Also included</h2>
+        <ul>
+          <li>A PDF report with your business name and contact, a summary, a conformance table, the rounds compared and every issue with its screenshots.</li>
+          <li>A CSV issue list for any bug tracker or spreadsheet that imports CSV.</li>
+          <li>Audit history for each client, and a backup file you can export.</li>
+          <li>No server, no sign-in and no permissions asked. Screenshots come in through the system photo picker, so the app never sees your photo library.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="price">
+      <div class="wrap">
+        <h2 id="price">Price</h2>
+        <p class="price">$49.99 <span>once</span></p>
+        <p>That's less than an hour of audit billing, so it pays for itself on your first audit. There is no subscription and no in-app purchase. There is no server to run, so there is nothing to charge you for each month.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq">
+      <div class="wrap">
+        <h2 id="faq">Questions and answers</h2>
+        <dl class="faq">
+          <dt>Does it test the app for me?</dt>
+          <dd>No. It is for manual testing. You test with VoiceOver and the other settings, and the app keeps your findings, verdicts and rounds in order and writes the report.</dd>
+
+          <dt>Does the report certify compliance with the European Accessibility Act?</dt>
+          <dd>No. The report is your own assessment as the auditor, not a certification of legal compliance, and it says so.</dd>
+
+          <dt>Which standards does it cover?</dt>
+          <dd>WCAG 2.2 Level A and AA, all 55 success criteria, cross-referenced to EN 301 549 V3.2.1 clause 11. The six criteria new in WCAG 2.2 have no clause there. For four criteria (2.4.1, 2.4.5, 3.2.3 and 3.2.4), the matching clause is void for software. The app, the report and the CSV mark both kinds.</dd>
+
+          <dt>Does it audit websites or Android apps?</dt>
+          <dd>No. The checklist and test steps are written for native iOS apps.</dd>
+
+          <dt>Which languages?</dt>
+          <dd>The app, the checklist and its test steps are in English, German and French, and follow your iPhone's language. The PDF report and the CSV issue list are in English, because they go to clients and bug trackers.</dd>
+
+          <dt>Where is my data?</dt>
+          <dd>Only on your iPhone. The app has no account and no server, and collects nothing. Files leave the phone only when you share them. Exported reports, issue lists and backups are not encrypted and may hold your clients' confidential data, so send them with care.</dd>
+
+          <dt>Can I bring my audits to a new iPhone?</dt>
+          <dd>Yes. Export a backup file, screenshots included, and restore it on the other phone. Audits that are new to that phone are added. If the backup would replace an audit that differs from the one on the phone, the app names it and asks before it replaces it. Your app data is also part of your usual iPhone backup.</dd>
+
+          <dt>Will it import into my client's bug tracker?</dt>
+          <dd>The CSV issue list has one row per issue with named columns (Issue ID, Screen, Criteria, EN 301 549 clauses, Severity, Status, Steps to reproduce, Recommended fix and more). Any tracker or spreadsheet that imports CSV can read it.</dd>
+
+          <dt>Can I put my own name on the report?</dt>
+          <dd>Yes. Your business name and contact go on the cover. Logos are not supported yet.</dd>
+
+          <dt>Does it run on iPad?</dt>
+          <dd>It is made for iPhone, iOS 17 or later.</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap small">
+      <p>Criterion numbers follow WCAG 2.2, Copyright © W3C® (MIT, ERCIM, Keio, Beihang). Titles and test steps are our own wording. Audit Ledger is not affiliated with or endorsed by W3C or ETSI.</p>
+      <p>iPhone, iOS, VoiceOver and App Store are trademarks of Apple Inc. They are named here only to describe what the app tests and where it is sold.</p>
+      <p>This page uses no cookies, no tracking and no outside files.</p>
+    </div>
+  </footer>
+</body>
+</html>
